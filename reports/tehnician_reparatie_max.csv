@@ -1,0 +1,16 @@
+Camp,Valoare
+Tip,Tehnician
+Status,Activ
+ID,5
+Nume,Popescu
+Prenume,Alexandru
+CNP,1900505123456
+Oras,Bucuresti
+Data_angajarii,1,1,2018
+Salariu,8720
+
+Cerere_maxima_ID,9
+Cerere_maxima_Durata_estimata,12
+Cerere_maxima_Tip,Televizor
+Cerere_maxima_Marca,LG
+Cerere_maxima_Model,OLED55

@@ -1,0 +1,13 @@
+#ANGAJATI
+Supervizor,Mihai,Iulia,1600101123456,Bucuresti,1,1,2015
+Receptioner,Ene,Diana,2700202123456,Cluj,1,1,2018
+Tehnician,Popescu,Irina,1850303123456,Iasi,1,1,2019,Frigider:Samsung
+Tehnician,Ionescu,Timotei,1880404123456,Brasov,1,1,2020,Televizor:LG
+
+#CATALOG
+Frigider,Samsung,CoolMax,2020,2500,Da
+Televizor,LG,OLED55,2022,4500,55,inch
+
+#CERERI
+Frigider,Samsung,CoolMax,2
+Televizor,LG,OLED55,3

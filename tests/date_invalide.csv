@@ -1,0 +1,35 @@
+#ANGAJATI
+Tehnician,Pop,Ana,123,Bucuresti,1,1,2020,Frigider:Samsung
+Tehnician,Ionescu,Maria,3990101123456,Cluj,1,1,2020,Televizor:LG
+Tehnician,Georgescu,Ion,7990101123456,Iasi,1,1,2020,Frigider:LG
+Tehnician,Ab,Daniel,1990101123456,Brasov,1,1,2020,Masina de spalat:Arctic
+Tehnician,Marinescu,AnabananaaaAnabananaaaAnabananaaaaa,1990101123456,Pitesti,1,1,2020,Televizor:Samsung
+Tehnician,Tanar,Prea,5100101123456,Bucuresti,1,1,2025,Frigider:Samsung
+Tehnician,Marin,Ion,1991301123456,Cluj,1,1,2020,Televizor:LG
+Tehnician,Popa,George,1990001123456,Iasi,1,1,2020,Frigider:Arctic
+Tehnician,Stan,Ana,1990100123456,Brasov,1,1,2020,Masina de spalat:LG
+Tehnician,Dumitrescu,Maria,1990132123456,Pitesti,1,1,2020,Televizor:Samsung
+Tehnician,Vasilescu,Ion,1990230123456,Constanta,1,1,2020,Frigider:LG
+Tehnician,Georgescu,Ana,1990101481234,Bucuresti,1,1,2020,Televizor:LG
+Tehnician,Popescu,Dan,1990101991234,Cluj,1,1,2020,Frigider:Samsung
+Tehnician,Fara,Spec,1990101123456,Iasi,1,1,2020
+Supervizor,Valid,Unu,1650101123456,Bucuresti,1,1,2015
+Receptioner,Valid,Doi,2700202123456,Cluj,1,1,2018
+Tehnician,Valid,Trei,1800303123456,Iasi,5,6,2017,Frigider:Samsung;Televizor:LG
+Tehnician,Valid,Patru,1850404123456,Brasov,3,3,2019,Masina de spalat:Arctic
+Tehnician,Valid,Cinci,1850304123459,Brasov,3,3,2021,Masina de spalat:Arctic
+
+#CATALOG
+Frigider,Samsung,CoolMax,2020,2500,Da
+Televizor,LG,OLED55,2022,4500,55,inch
+Masina de spalat,Arctic,WashPro,2019,1800,7
+
+#CERERI
+Televizor,Beko,UnknownX,3
+Frigider,LGInvalid,ModelX,2
+Televizor,LG,OLED55,0
+Televizor,Sony,BraviaX,2
+Televizor,LG,OLED55,3
+Frigider,Samsung,CoolMax,2
+Masina de spalat,Arctic,WashPro,1
+Frigider,LGInvalid,ModelX,2

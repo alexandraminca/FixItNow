@@ -1,0 +1,25 @@
+#ANGAJATI
+Supervizor,Ionescu,Mihai,1600101123456,Bucuresti,1,1,2010
+Receptioner,Balan,Ion,2700202123456,Bucuresti,1,1,2015
+Tehnician,Georgescu,Gigel,1950303123456,Cluj,1,1,2019,Frigider:Samsung;Televizor:LG
+Tehnician,Radu,Ioana,1920404123456,Iasi,1,1,2018,Frigider:Samsung
+Tehnician,Radulescu,Irina,1880505123456,Brasov,1,1,2017,Frigider:Samsung
+Tehnician,Irimia,Mihaela,1870505123456,Craiova,1,1,2020,Masina de spalat:Arctic
+
+#CATALOG
+Frigider,Samsung,CoolMax,2020,2500,Da
+Televizor,LG,NanoCell65,2021,4500,55,inch
+Masina de spalat,Arctic,WashPro,2019,1800,7
+
+#CERERI
+Frigider,Samsung,CoolMax,5
+Frigider,Samsung,CoolMax,4
+Masina de spalat,Arctic,WashPro,4
+Frigider,Samsung,CoolMax,3
+Frigider,Samsung,CoolMax,5
+Frigider,Samsung,CoolMax,4
+Frigider,Samsung,CoolMax,3
+Televizor,LG,NanoCell65,4
+Frigider,Samsung,CoolMax,3
+Frigider,Samsung,CoolMax,3
+Televizor,LG,NanoCell65,4

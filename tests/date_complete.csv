@@ -1,0 +1,34 @@
+#ANGAJATI
+Supervizor,Popescu,Ion,1960512123456,Bucuresti,1,1,2020
+Supervizor,Marinescu,George,1750314123456,Cluj,15,3,2019
+Receptioner,Ionescu,Maria,6000430123456,Cluj,10,1,2019
+Receptioner,Dumitrescu,Ana,2850228123456,Timisoara,20,2,2021
+Tehnician,Georgescu,Andrei,1961001123456,Iasi,5,6,2018,Frigider:Samsung;Televizor:LG
+Tehnician,Marin,Elena,2990202123456,Bucuresti,3,3,2021,Masina de spalat:Arctic;Televizor:LG
+Tehnician,Stan,Mihai,1981215123456,Brasov,7,9,2017,Frigider:Samsung;Masina de spalat:Arctic
+Tehnician,Popa,Cristina,2920505123456,Constanta,12,5,2020,Televizor:LG;Frigider:Samsung
+
+#CATALOG
+Frigider,Samsung,CoolMax,2020,2500,Da
+Frigider,Samsung,Frost200,2018,2200,Nu
+Frigider,Samsung,IcePro,2019,2300,Da
+Masina de spalat,Arctic,WashPro,2019,1800,7
+Masina de spalat,Arctic,CleanMax,2021,2000,8
+Televizor,LG,OLED55,2022,4500,55,inch
+Televizor,LG,NanoCell65,2021,3800,65,inch
+Televizor,Sony,BraviaX,2021,4000,50,inch
+
+#CERERI
+Televizor,LG,OLED55,3
+Televizor,LG,OLED55,2
+Frigider,Samsung,CoolMax,2
+Masina de spalat,Arctic,WashPro,1
+Televizor,LG,OLED55,1
+Frigider,Samsung,Frost200,3
+Masina de spalat,Arctic,CleanMax,2
+Televizor,LG,NanoCell65,4
+Frigider,Samsung,IcePro,1
+Televizor,LG,OLED55,2
+Masina de spalat,Arctic,WashPro,3
+Frigider,Samsung,CoolMax,1
+Televizor,Samsung,QLED55,2 
